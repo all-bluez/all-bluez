@@ -1,9 +1,11 @@
+<p>
 <a href="https://www.allbluez.in">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <img src="assets/hero-light.svg" width="100%" alt="I build web apps, mobile apps, desktop apps and AI features. AllBlueZ is the one-person studio of Zeeshan Ahmad Khan.">
   </picture>
 </a>
+</p>
 
 Hi, I'm **Zeeshan Ahmad Khan**, a full stack developer from India with 5+ years of experience. AllBlueZ is my own studio, and I design, build and ship everything here myself.
 
@@ -13,12 +15,14 @@ My personal GitHub is **[@zeeshan-ahmad-khan](https://github.com/zeeshan-ahmad-k
 
 ## Fragmio
 
+<p>
 <a href="https://fragmio.allbluez.in">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/fragmio-dark.svg">
     <img src="assets/fragmio-light.svg" width="100%" alt="Fragmio cuts one long video into many short clips in different shapes">
   </picture>
 </a>
+</p>
 
 A free Windows app that turns one long video into many short clips for Shorts, Reels and TikTok. It runs fully offline, so your videos never leave your computer.
 
@@ -45,10 +49,12 @@ I'm a Full Stack Developer at Algoscale Technologies. Before that I worked at CE
 
 ## Tools I use
 
+<p>
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
     <img src="assets/stack-light.svg" width="100%" alt="TypeScript, React, Next.js, React Native, Node.js, PostgreSQL, MongoDB, Electron, AWS, Python, Claude, ChatGPT, Gemini">
   </picture>
+</p>
 
 - **Backend:** Node.js, Express, REST APIs, Socket.io, PostgreSQL, MongoDB, MySQL
 - **Frontend:** React, Next.js, React Native (Expo), Electron, Tailwind CSS, Redux Toolkit, Zustand
